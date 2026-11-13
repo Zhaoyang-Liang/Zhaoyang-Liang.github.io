@@ -128,6 +128,7 @@ Current display rules:
 - There is no separate PDF button and no paragraph-length paper description.
 - Optional funding/support appears above the title in small dark green text.
 - Keywords appear below the authors in muted italic text.
+- Entries with a `video_url` show a separate muted italic video link below the keywords. Use `video_label` for the link text.
 - Do not add a journal, conference, or manuscript-status label unless the user supplies and requests it.
 
 Example entry:
@@ -158,6 +159,7 @@ The renderer prefers `support_en` and `keywords_en`, falling back to `support` a
 
 The current PDFs are:
 
+- `files/precision-allocation.pdf`
 - `files/bootstrapping-ring-switching.pdf`
 - `files/theta-series-ideal-lattices.pdf`
 - `files/secure-deduplication-iot.pdf`

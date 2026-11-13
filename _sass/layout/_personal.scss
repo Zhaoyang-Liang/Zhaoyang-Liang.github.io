@@ -283,12 +283,22 @@ html[data-theme="dark"] .theme-toggle {
     line-height: 1.6;
     margin: 0 0 7px;
   }
-  .research-paper__keywords {
+  .research-paper__keywords,
+  .research-paper__video {
     color: var(--global-text-color-light);
     font-size: 17px;
     font-style: italic;
     line-height: 1.6;
     margin: 0;
+  }
+  .research-paper__video {
+    margin-top: 4px;
+    a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+    a:hover, a:focus-visible { color: var(--global-link-color-hover); }
   }
 }
 

@@ -1,3 +1,19 @@
+- id: precision-allocation
+  category: selected
+  title: "A New Approach to Reducing Modulus Requirements in Homomorphic Computation: Precision Allocation in CKKS"
+  authors:
+    - Zhaoyang Liang
+    - Runkun Liu
+    - Jingwei Fang
+    - Dan Ding
+  keywords:
+    - FHE
+    - noise analysis
+    - computational algebra
+  pdf: /files/precision-allocation.pdf
+  video_url: "https://www.bilibili.com/video/BV1HnW16fEos?vd_source=6ac29e4c45f91acf6c556c2ef9268dba"
+  video_label: "Talk Video"
+
 - id: bootstrapping-ring-switching
   category: selected
   title: "Bootstrapping via Ring Switching without Slot Recovery: Independent Leaf Evaluation for SIMD-packed Ciphertexts"
