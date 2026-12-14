@@ -159,6 +159,7 @@ The renderer prefers `support_en` and `keywords_en`, falling back to `support` a
 
 The current PDFs are:
 
+- `files/root-subset-fields-rs-simd.pdf`
 - `files/precision-allocation.pdf`
 - `files/bootstrapping-ring-switching.pdf`
 - `files/theta-series-ideal-lattices.pdf`

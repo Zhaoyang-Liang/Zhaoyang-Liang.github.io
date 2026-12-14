@@ -1,3 +1,17 @@
+- id: root-subset-fields-rs-simd
+  category: selected
+  title: "There Is No Tower to Climb: Approximate Fully Homomorphic Encryption over Root Subset Fields via RS-SIMD Encoding"
+  authors:
+    - Zhaoyang Liang
+    - Dan Ding
+  keywords:
+    - FHE
+    - SIMD
+    - Number field
+    - Bootstrapping
+    - Lattice security
+  pdf: /files/root-subset-fields-rs-simd.pdf
+
 - id: precision-allocation
   category: selected
   title: "A New Approach to Reducing Modulus Requirements in Homomorphic Computation: Precision Allocation in CKKS"
