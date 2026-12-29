@@ -399,6 +399,17 @@ html[data-theme="dark"] .theme-toggle {
   font-weight: 600;
 }
 
+.competition-card--text-only {
+  display: block;
+  .competition-card__body { height: auto; max-height: none; overflow: visible; }
+  .competition-card__heading-row { flex-wrap: wrap; gap: 6px 18px; }
+}
+.page__content .competition-card--text-only .competition-card__body h2 {
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+}
+
 /* Remaining awards use a quiet text list below the three featured entries. */
 .other-awards {
   margin: 0;

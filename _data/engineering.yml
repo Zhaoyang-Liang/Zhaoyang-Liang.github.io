@@ -23,8 +23,4 @@
   # project: "Module-LWE 全同态加密芯片"
   description: "基于 Module-LWE 的全同态加密芯片设计与实现。"
   description_en: "Design and implementation of a Module-LWE-based fully homomorphic encryption processor."
-  image: /images/engineering/MLWE.png
-  image_alt: "Module-CKKS 全同态加密硬件项目展示"
-  image_alt_en: "Module-CKKS fully homomorphic encryption hardware project"
-  placeholder: "项目图片"
-  placeholder_en: "Project image"
+  hide_image: true

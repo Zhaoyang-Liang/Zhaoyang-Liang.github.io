@@ -17,7 +17,8 @@
   {% assign entry_image_alt = entry.image_alt_en | default: entry.image_alt %}
   {% assign entry_placeholder = entry.placeholder_en | default: entry.placeholder %}
 {% endif %}
-<article class="competition-card">
+<article class="competition-card{% if entry.hide_image %} competition-card--text-only{% endif %}">
+  {% unless entry.hide_image %}
   <div class="competition-card__media">
     {% if entry.image %}
     <img src="{{ entry.image | relative_url }}" alt="{{ entry_image_alt | default: entry_title | escape }}" loading="lazy">
@@ -25,6 +26,7 @@
     <span class="competition-card__placeholder" role="img" aria-label="{{ entry_image_alt | default: entry_title | escape }}">{{ entry_placeholder | default: "项目图片" }}</span>
     {% endif %}
   </div>
+  {% endunless %}
 
   <div class="competition-card__body">
     <div class="competition-card__heading-row">

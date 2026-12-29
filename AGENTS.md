@@ -191,6 +191,8 @@ Example:
 
 The `showcase-entry.html` include renders both internship and project cards. Avoid placing both an internship and project in the same section by omitting or mistyping `type`.
 
+Set `hide_image: true` to render a text-only entry with no image or placeholder. The Module-CKKS engineering project uses this presentation in both languages.
+
 ## Competitions and awards
 
 Competition content is stored in `_data/competitions.yml`.
@@ -235,7 +237,7 @@ Engineering and featured competition cards are designed around a `16:10` image.
 - Store the file in the correct content directory and reference it with a root-relative path beginning with `/`.
 - Write meaningful `image_alt` and `image_alt_en` text.
 
-If `image` is omitted, the shared card include renders a placeholder. Do not create separate Chinese and English copies of the same visual unless the visual itself contains language-specific text.
+If `image` is omitted, the shared card include renders a placeholder unless `hide_image: true` is set; that flag removes the media column entirely. Do not create separate Chinese and English copies of the same visual unless the visual itself contains language-specific text.
 
 ## Layout and component map
 
