@@ -7,7 +7,6 @@ author_profile: true
 description: "Overview of Zhaoyang Liang's research, internship, and awards"
 lang: en
 lang_switch: /overview/
-last_updated: "2026-10-11"
 ---
 
 ## Zhaoyang Liang
@@ -29,5 +28,3 @@ Cryptography Science and Technology, Nankai University. Advisor: Prof. Dan Ding 
 - First Prize, National Cryptography Technology Competition
 - National Runner-up, DataCon Data Analysis Competition, Tsinghua University
 - Third Prize, Beijing–Tianjin–Hebei College Student Information Security Competition (CTF)
-
-<p class="overview-updated">Last updated: {{ page.last_updated }}</p>

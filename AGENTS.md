@@ -107,13 +107,9 @@ Overview is the concise landing page. First-time visitors to `/` see the English
 - Edit Chinese content in `_pages/overview.md`.
 - Mirror the same facts in English in `_pages/en-overview.md`.
 - Keep route metadata (`permalink`, `lang`, and `lang_switch`) intact.
-- The update date is manual. When the displayed information changes materially, update the `last_updated` value in both files:
+- Neither Overview version displays an update date. Do not add manual or automatic update-date lines unless the user explicitly requests them.
 
-```yaml
-last_updated: "YYYY-MM-DD"
-```
-
-This Overview line is the site's only update-date display. The global footer (follow links, copyright, and theme credits) has been removed from the layouts. Do not restore it or add an automatic build date unless the user explicitly changes this policy. Keep the repository's LICENSE file intact.
+The global footer (follow links, copyright, and theme credits) has been removed from the layouts. Do not restore it unless the user explicitly changes this policy. Keep the repository's LICENSE file intact.
 
 ## Research entries and PDFs
 
@@ -159,7 +155,7 @@ The renderer prefers `support_en` and `keywords_en`, falling back to `support` a
 
 The current PDFs are:
 
-- `files/root-subset-fields-rs-simd.pdf`
+- `files/beyond-the-cyclotomic-closure.pdf`
 - `files/precision-allocation.pdf`
 - `files/bootstrapping-ring-switching.pdf`
 - `files/theta-series-ideal-lattices.pdf`
@@ -280,7 +276,6 @@ Key CSS areas:
 - `.research-paper*`: research list.
 - `.competition-card*`: featured competition and engineering cards.
 - `.other-awards*`: compact award list.
-- `.overview-updated`: manual update-date line.
 - `@media` blocks: tablet and mobile behavior.
 
 Preserve dark-mode variables and test both light and dark themes after changing colors. Preserve mobile behavior at widths below `700px`. Avoid inline styles in Markdown or YAML when an existing class can express the design.
@@ -354,7 +349,7 @@ Also verify:
 - The selected navigation entry alone is bold.
 - The language switch opens the matching counterpart.
 - Profile language follows the page rules above: `/main/` and `/research/` display English identity, while other Chinese routes use Chinese identity.
-- No global footer or duplicate update-date line appears.
+- No global footer or update-date line appears.
 - Email uses `mailto:budongjishubu@gmail.com`.
 - GitHub opens `https://github.com/Zhaoyang-Liang`.
 - Research titles open their local PDFs.

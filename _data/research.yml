@@ -1,6 +1,6 @@
 - id: root-subset-fields-rs-simd
   category: selected
-  title: "There Is No Tower to Climb: Approximate Fully Homomorphic Encryption over Root Subset Fields via RS-SIMD Encoding"
+  title: "Beyond the Cyclotomic Closure: Approximate Fully Homomorphic Encryption over Root-Subset Fields"
   authors:
     - Zhaoyang Liang
     - Dan Ding
@@ -10,7 +10,7 @@
     - Number field
     - Bootstrapping
     - Lattice security
-  pdf: /files/root-subset-fields-rs-simd.pdf
+  pdf: /files/beyond-the-cyclotomic-closure.pdf
 
 - id: precision-allocation
   category: selected

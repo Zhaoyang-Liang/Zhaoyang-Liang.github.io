@@ -5,7 +5,6 @@ author_profile: true
 description: " "
 lang: zh
 lang_switch: /
-last_updated: "2026-10-11"
 ---
 
 ## 梁朝阳
@@ -27,5 +26,3 @@ last_updated: "2026-10-11"
 - 全国密码学技术竞赛一等奖
 - 清华大学网研院 DataCon 数据分析大赛全国亚军
 - CTF-京津冀大学生信息安全网络攻防大赛省市级三等奖
-
-<p class="overview-updated">最近更新：{{ page.last_updated }}</p>

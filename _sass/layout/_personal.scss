@@ -425,18 +425,6 @@ html[data-theme="dark"] .theme-toggle {
   line-height: 1.65;
 }
 
-.page__content .overview-updated {
-  margin: 42px 0 0;
-  padding-top: 11px;
-  border-top: 1px solid var(--global-border-color);
-  color: var(--global-text-color-light);
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  text-align: right;
-}
-
 @media (max-width: 1000px) {
   :root { --site-gutter: 28px; }
   #main { grid-template-columns: 170px minmax(0, 1fr); gap: 36px; }
